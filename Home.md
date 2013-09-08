@@ -80,14 +80,16 @@
 * [Firefox NoScript Addon](http://noscript.net)
 
 ## Kapitel 8
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
+* [Confused Deputy](http://en.wikipedia.org/wiki/Confused_Deputy)
+* [CSRF erlaubt Webcam-Upload](http://heise.de/-1776339)
+* [XMLHttpRequest](http://www.w3.org/TR/XMLHttpRequest)
+* [Captchas](https://de.wikipedia.org/wiki/Captcha)
+* [Synchronizer Token Pattern](http://www.corej2eepatterns.com/Design/PresoDesign.htm)
+* [BouncyCastle](http://www.bouncycastle.org)
+* [Enterprise Security API (ESAPI)](https://www.owasp.org/index.php/Category:OWASP_Enterprise_Security_API)
+* [Spring Security 3.2.0 CSRF Protection](http://blog.springsource.org/2013/08/21/spring-security-3-2-0-rc1-highlights-csrf-protection)
+* [OWASP CSRFGuard](https://www.owasp.org/index.php/Category:OWASP_CSRFGuard_Project)
+* [OWASP CSRFGuard Konfiguration](https://www.owasp.org/index.php/CSRFGuard_3_Configuration)
 
 ## Kapitel 9
 * []()
