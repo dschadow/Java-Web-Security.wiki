@@ -12,6 +12,7 @@
 
 ## Kapitel 3
 * [Java 7 Update 21 Release Notes](http://www.oracle.com/technetwork/java/javase/7u21-relnotes-1932873.html)
+* [Secure Coding Guidelines for the Java Programming Language](http://www.oracle.com/technetwork/java/seccodeguide-139067.html)
 * [Secure Coding Guidelines for the Java Programming Language Online-Training](https://blogs.oracle.com/javatraining/entry/oracle_secure_java_coding_guidelines)
 * [Java SE Security Documentation](http://docs.oracle.com/javase/7/docs/technotes/guides/security/index.html)
 * [Bytecode Verifier](http://docs.oracle.com/javase/specs/jvms/se7/html/jvms-4.html#jvms-4.10)
@@ -39,6 +40,7 @@
 * [hashcat](http://hashcat.net)
 * [jBCrypt](http://www.mindrot.org/projects/jBCrypt)
 * [CrypTool](http://www.cryptool.de)
+* [JSR 349: Bean Validation 1.1](http://beanvalidation.org/1.1/spec)
 * [Hibernate Validator](http://www.hibernate.org/subprojects/validator.html)
 * [OWASP WebScarab](https://www.owasp.org/index.php/Category:OWASP_WebScarab_Project)
 * [OWASP ZAP](https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project)
@@ -59,6 +61,7 @@
 * [Selenium](http://www.seleniumhq.org)
 
 ## Kapitel 6
+* [Phrack Magazine SQL Injection](http://www.phrack.org/issues.html?id=8&issue=54)
 * [sqlmap](http://sqlmap.org)
 * [OWASP Testing Guide](https://www.owasp.org/index.php/OWASP_Testing_Project)
 * [Spring Framework](http://www.springsource.org/spring-framework)
@@ -74,10 +77,13 @@
 * [Apache Tomcat](http://tomcat.apache.org)
 * [OWASP Java HTML Sanitizer Project](https://www.owasp.org/index.php/OWASP_Java_HTML_Sanitizer_Project)
 * [Java Server Faces selectItems Tag](http://docs.oracle.com/javaee/6/javaserverfaces/2.1/docs/vdldocs/facelets/f/selectItems.html)
+* [What’s New in JSF: A Complete Tour of JSF 2.2](http://www.myexpospace.com/JavaOne2012/SessionFiles/CON3870_PDF_3870_0001.pdf)
 * [Coverity Security Library (CSL)](https://github.com/coverity/coverity-security-library)
 * [Coverity Security Library Tutorial](http://www.coverity.com/srl/a-guide-to-fixing-xss-for-devs.html)
 * [OWASP Java Encoder Project](https://www.owasp.org/index.php/OWASP_Java_Encoder_Project)
 * [Firefox NoScript Addon](http://noscript.net)
+* [Anti cross-site scripting (XSS) filter for Java web apps](http://www.javacodegeeks.com/2012/07/anti-cross-site-scripting-xss-filter.html)
+* [Content Security Policy (CSP)](http://www.w3.org/TR/CSP)
 
 ## Kapitel 8
 * [Confused Deputy](http://en.wikipedia.org/wiki/Confused_Deputy)
@@ -118,6 +124,6 @@
 * [Spring Framework](http://www.springsource.org/spring-framework)
 * [Spring Security](http://www.springsource.org/spring-security)
 * [Central Authentication Service](http://www.jasig.org/cas)
-* * [Spring Security 3.2.0 CSRF Protection](http://blog.springsource.org/2013/08/21/spring-security-3-2-0-rc1-highlights-csrf-protection)
+* [Spring Security 3.2.0 CSRF Protection](http://blog.springsource.org/2013/08/21/spring-security-3-2-0-rc1-highlights-csrf-protection)
 * [Spring Security 3.2.0 Security Headers](http://blog.springsource.org/2013/08/23/spring-security-3-2-0-rc1-highlights-security-headers)
 * [Apache Shiro](http://shiro.apache.org)
