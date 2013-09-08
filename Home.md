@@ -50,13 +50,13 @@
 * [Robustheit](https://de.wikipedia.org/wiki/Robustheit)
 
 ## Kapitel 5
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
+* [HTTP Strict Transport Security (HSTS)](http://tools.ietf.org/html/rfc6797)
+* [sslstrip](http://www.thoughtcrime.org/software/sslstrip)
+* [Spring Security 3.2.0 Security Headers](http://blog.springsource.org/2013/08/23/spring-security-3-2-0-rc1-highlights-security-headers)
+* [TLS 1.0](http://tools.ietf.org/html/rfc2246)
+* [TLS 1.2](http://tools.ietf.org/html/rfc5246)
+* [SSL Labs](https://www.ssllabs.com)
+* [Selenium](http://www.seleniumhq.org)
 
 ## Kapitel 6
 * []()
