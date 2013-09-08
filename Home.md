@@ -27,11 +27,45 @@
 * [CWE/SANS Top 25](http://cwe.mitre.org/top25)
 
 ## Kapitel 4
-* []()
+* [Apache Commons](http://commons.apache.org)
+* [Enterprise Security API (ESAPI)](https://www.owasp.org/index.php/Category:OWASP_Enterprise_Security_API)
+* [OWASP Top 10](https://www.owasp.org/index.php/OWASP_Top_Ten)
+* [Threat Modeling](https://www.owasp.org/index.php/Application_Threat_Modeling)
+* [Microsoft SDL Threat Modeling Tool](http://www.microsoft.com/security/sdl/adopt/threatmodeling.aspx)
+* [xkcd Exploits of a Mom](http://xkcd.com/327)
+* [Firefox Groundspeed Addon](https://addons.mozilla.org/en-us/firefox/addon/groundspeed)
+* [Rainbow-Table](https://de.wikipedia.org/wiki/Rainbow_Table)
+* [Reverse Hash Calculator](https://isc.sans.edu/tools/reversehash.html)
+* [hashcat](http://hashcat.net)
+* [jBCrypt](http://www.mindrot.org/projects/jBCrypt)
+* [CrypTool](http://www.cryptool.de)
+* [Hibernate Validator](http://www.hibernate.org/subprojects/validator.html)
+* [OWASP WebScarab](https://www.owasp.org/index.php/Category:OWASP_WebScarab_Project)
+* [OWASP ZAP](https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project)
+* [Mail::RFC822::Address: regexp-based address validation](http://www.ex-parrot.com/~pdw/Mail-RFC822-Address.html)
+* [OVal Framework](http://oval.sourceforge.net)
+* [Apache Commons Validator](http://commons.apache.org/validator)
+* [xkcd Regular Expressions](http://xkcd.com/208)
+* [HTTP Statuscodes](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html)
+* [Robustheit](https://de.wikipedia.org/wiki/Robustheit)
 
 ## Kapitel 5
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
 
 ## Kapitel 6
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
 
 ## Kapitel 7
 * [Apache Tomcat](http://tomcat.apache.org)
@@ -40,12 +74,44 @@
 * [Coverity Security Library (CSL)](https://github.com/coverity/coverity-security-library)
 * [Coverity Security Library Tutorial](http://www.coverity.com/srl/a-guide-to-fixing-xss-for-devs.html)
 * [OWASP Java Encoder Project](https://www.owasp.org/index.php/OWASP_Java_Encoder_Project)
-* [Firefox NoScript-Addon](http://noscript.net)
+* [Firefox NoScript Addon](http://noscript.net)
 
 ## Kapitel 8
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
 
 ## Kapitel 9
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
 
 ## Kapitel 10
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
 
 ## Anhang
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
