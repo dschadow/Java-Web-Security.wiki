@@ -115,11 +115,9 @@
 * [Microsoft Security Development Lifecycle](http://www.microsoft.com/security/sdl)
 
 ## Anhang
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
+* [Spring Framework](http://www.springsource.org/spring-framework)
+* [Spring Security](http://www.springsource.org/spring-security)
+* [Central Authentication Service](http://www.jasig.org/cas)
+* * [Spring Security 3.2.0 CSRF Protection](http://blog.springsource.org/2013/08/21/spring-security-3-2-0-rc1-highlights-csrf-protection)
+* [Spring Security 3.2.0 Security Headers](http://blog.springsource.org/2013/08/23/spring-security-3-2-0-rc1-highlights-security-headers)
+* [Apache Shiro](http://shiro.apache.org)
