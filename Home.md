@@ -59,13 +59,16 @@
 * [Selenium](http://www.seleniumhq.org)
 
 ## Kapitel 6
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
+* [sqlmap](http://sqlmap.org)
+* [OWASP Testing Guide](https://www.owasp.org/index.php/OWASP_Testing_Project)
+* [Spring Framework](http://www.springsource.org/spring-framework)
+* [Hibernate](http://www.hibernate.org)
+* [JDBC API](http://www.oracle.com/technetwork/java/javase/jdbc)
+* [Enterprise Security API Encoder Interface](http://owasp-esapi-java.googlecode.com/svn/trunk_doc/latest/org/owasp/esapi/Encoder.html)
+* [OWASP Attacks](https://www.owasp.org/index.php/Attacks)
+* [XQuery](http://www.w3.org/XML/Query)
+* [XQuery Update Facility](http://www.w3.org/TR/xquery-update-10)
+* [Apache HTTP Server mod_rewrite and mod_dav Vulnerabilities](http://secunia.com/advisories/53154)
 
 ## Kapitel 7
 * [Apache Tomcat](http://tomcat.apache.org)
