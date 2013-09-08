@@ -95,7 +95,7 @@
 * [Jenkins](http://jenkins-ci.org)
 * [Hudson](http://hudson-ci.org)
 * [FindBugs](http://findbugs.sourceforge.net)
-* [FindBugs Bug Patterns](http://findbugs.sourceforge.net/bugDescriptions.html)
+* [FindBugs Bug Descriptions](http://findbugs.sourceforge.net/bugDescriptions.html)
 * [PMD](http://pmd.sourceforge.net)
 * [PMD Security Code Guidelines](http://pmd.sourceforge.net/pmd-5.0.3/rules/java/sunsecure.html)
 * [Java Secure Coding Guidelines](http://www.oracle.com/technetwork/java/seccodeguide-139067.html)
@@ -106,14 +106,13 @@
 * [sqlmap](http://sqlmap.org)
 
 ## Kapitel 10
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
+* [Spring Security](http://www.springsource.org/spring-security)
+* [Apache Shiro](http://shiro.apache.org)
+* [Java Community Process](http://www.jcp.org)
+* [CrypTool](http://www.cryptool.de)
+* [OWASP Development Guide](https://www.owasp.org/index.php/Category:OWASP_Guide_Project)
+* [Selenium](http://www.seleniumhq.org)
+* [Microsoft Security Development Lifecycle](http://www.microsoft.com/security/sdl)
 
 ## Anhang
 * []()
