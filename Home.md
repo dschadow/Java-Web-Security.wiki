@@ -11,6 +11,13 @@
 * [Microsoft Security Development Lifecycle](http://www.microsoft.com/security/sdl)
 
 ## Kapitel 3
+* [Apache Tomcat](http://tomcat.apache.org)
+* [OWASP Java HTML Sanitizer Project](https://www.owasp.org/index.php/OWASP_Java_HTML_Sanitizer_Project)
+* [Java Server Faces selectItems Tag](http://docs.oracle.com/javaee/6/javaserverfaces/2.1/docs/vdldocs/facelets/f/selectItems.html)
+* [Coverity Security Library (CSL)](https://github.com/coverity/coverity-security-library)
+* [Coverity Security Library Tutorial](http://www.coverity.com/srl/a-guide-to-fixing-xss-for-devs.html)
+* [OWASP Java Encoder Project](https://www.owasp.org/index.php/OWASP_Java_Encoder_Project)
+* [Firefox NoScript-Addon](http://noscript.net)
 
 ## Kapitel 4
 
