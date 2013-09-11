@@ -54,7 +54,7 @@
 ## Kapitel 5
 * [HTTP Strict Transport Security (HSTS)](http://tools.ietf.org/html/rfc6797)
 * [sslstrip](http://www.thoughtcrime.org/software/sslstrip)
-* [Spring Security 3.2.0 Security Headers](http://blog.springsource.org/2013/08/23/spring-security-3-2-0-rc1-highlights-security-headers)
+* [Spring Security 3.2.0 Security Headers](http://spring.io/blog/2013/08/23/spring-security-3-2-0-rc1-highlights-security-headers)
 * [TLS 1.0](http://tools.ietf.org/html/rfc2246)
 * [TLS 1.2](http://tools.ietf.org/html/rfc5246)
 * [SSL Labs](https://www.ssllabs.com)
@@ -64,7 +64,7 @@
 * [Phrack Magazine SQL Injection](http://www.phrack.org/issues.html?id=8&issue=54)
 * [sqlmap](http://sqlmap.org)
 * [OWASP Testing Guide](https://www.owasp.org/index.php/OWASP_Testing_Project)
-* [Spring Framework](http://www.springsource.org/spring-framework)
+* [Spring Framework](http://projects.spring.io/spring-framework)
 * [Hibernate](http://www.hibernate.org)
 * [JDBC API](http://www.oracle.com/technetwork/java/javase/jdbc)
 * [Enterprise Security API Encoder Interface](http://owasp-esapi-java.googlecode.com/svn/trunk_doc/latest/org/owasp/esapi/Encoder.html)
@@ -93,7 +93,7 @@
 * [Synchronizer Token Pattern](http://www.corej2eepatterns.com/Design/PresoDesign.htm)
 * [BouncyCastle](http://www.bouncycastle.org)
 * [Enterprise Security API (ESAPI)](https://www.owasp.org/index.php/Category:OWASP_Enterprise_Security_API)
-* [Spring Security 3.2.0 CSRF Protection](http://blog.springsource.org/2013/08/21/spring-security-3-2-0-rc1-highlights-csrf-protection)
+* [Spring Security 3.2.0 CSRF Protection](http://spring.io/blog/2013/08/21/spring-security-3-2-0-rc1-highlights-csrf-protection)
 * [OWASP CSRFGuard](https://www.owasp.org/index.php/Category:OWASP_CSRFGuard_Project)
 * [OWASP CSRFGuard Configuration](https://www.owasp.org/index.php/CSRFGuard_3_Configuration)
 
@@ -112,7 +112,7 @@
 * [sqlmap](http://sqlmap.org)
 
 ## Kapitel 10
-* [Spring Security](http://www.springsource.org/spring-security)
+* [Spring Security](http://projects.spring.io/spring-security/)
 * [Apache Shiro](http://shiro.apache.org)
 * [Java Community Process](http://www.jcp.org)
 * [CrypTool](http://www.cryptool.de)
@@ -121,9 +121,9 @@
 * [Microsoft Security Development Lifecycle](http://www.microsoft.com/security/sdl)
 
 ## Anhang
-* [Spring Framework](http://www.springsource.org/spring-framework)
-* [Spring Security](http://www.springsource.org/spring-security)
+* [Spring Framework](http://projects.spring.io/spring-framework)
+* [Spring Security](http://projects.spring.io/spring-security/)
 * [Central Authentication Service](http://www.jasig.org/cas)
-* [Spring Security 3.2.0 CSRF Protection](http://blog.springsource.org/2013/08/21/spring-security-3-2-0-rc1-highlights-csrf-protection)
-* [Spring Security 3.2.0 Security Headers](http://blog.springsource.org/2013/08/23/spring-security-3-2-0-rc1-highlights-security-headers)
+* [Spring Security 3.2.0 CSRF Protection](http://spring.io/blog/2013/08/21/spring-security-3-2-0-rc1-highlights-csrf-protection)
+* [Spring Security 3.2.0 Security Headers](http://spring.io/blog/2013/08/23/spring-security-3-2-0-rc1-highlights-security-headers)
 * [Apache Shiro](http://shiro.apache.org)
