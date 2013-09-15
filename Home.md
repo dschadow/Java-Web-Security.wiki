@@ -57,6 +57,7 @@
 * [Spring Security 3.2.0 Security Headers](http://spring.io/blog/2013/08/23/spring-security-3-2-0-rc1-highlights-security-headers)
 * [TLS 1.0](http://tools.ietf.org/html/rfc2246)
 * [TLS 1.2](http://tools.ietf.org/html/rfc5246)
+* [Recommendations for Secure Use of TLS and DTLS](http://tools.ietf.org/html/draft-sheffer-tls-bcp-00)
 * [SSL Labs](https://www.ssllabs.com)
 * [Selenium](http://www.seleniumhq.org)
 
