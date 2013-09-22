@@ -2,6 +2,8 @@
 * [Apache Software License 2.0](http://www.apache.org/licenses/LICENSE-2.0)
 * [Apache Maven](http://maven.apache.org)
 * [Apache Tomcat](http://tomcat.apache.org)
+* [Mozilla Firefox](https://www.mozilla.org)
+* [Mozilla Firefox Firebug Addon](https://addons.mozilla.org/de/firefox/addon/firebug)
 
 ## Kapitel 2
 * [Lastenheft](https://de.wikipedia.org/wiki/Lastenheft)
@@ -55,6 +57,7 @@
 * [HTTP Strict Transport Security (HSTS)](http://tools.ietf.org/html/rfc6797)
 * [sslstrip](http://www.thoughtcrime.org/software/sslstrip)
 * [Spring Security 3.2.0 Security Headers](http://spring.io/blog/2013/08/23/spring-security-3-2-0-rc1-highlights-security-headers)
+* [Security Capabilities Comparison (HSTS & CSP) for Mobile & Desktop Browsers](http://michael-coates.blogspot.de/2013/09/security-capabilities-comparison-hsts.html)
 * [TLS 1.0](http://tools.ietf.org/html/rfc2246)
 * [TLS 1.2](http://tools.ietf.org/html/rfc5246)
 * [Recommendations for Secure Use of TLS and DTLS](http://tools.ietf.org/html/draft-sheffer-tls-bcp-00)
