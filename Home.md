@@ -12,6 +12,7 @@
 * [Troy Hunt - Hack yourself first](http://www.troyhunt.com/2013/05/hack-yourself-first-how-to-go-on.html)
 * [Microsoft Security Development Lifecycle](http://www.microsoft.com/security/sdl)
 * [Building Security In Maturity Model](http://www.bsimm.com)
+* [OWASP Application Security Guide For CISOs](https://www.owasp.org/index.php/Application_Security_Guide_For_CISOs)
 
 ## Kapitel 3
 * [Java 7 Update 21 Release Notes](http://www.oracle.com/technetwork/java/javase/7u21-relnotes-1932873.html)
@@ -32,13 +33,18 @@
 
 ## Kapitel 4
 * [Apache Commons](http://commons.apache.org)
+* [Guava](https://code.google.com/p/guava-libraries)
 * [Enterprise Security API (ESAPI)](https://www.owasp.org/index.php/Category:OWASP_Enterprise_Security_API)
+* [OWASP](https://www.owasp.org)
+* [Coverity Security Library (CSL)](https://github.com/coverity/coverity-security-library)
+* [National Vulnerability Database](https://nvd.nist.gov)
+* [OWASP Dependency Check](https://www.owasp.org/index.php/OWASP_Dependency_Check)
 * [OWASP Top 10](https://www.owasp.org/index.php/OWASP_Top_Ten)
 * [Threat Modeling](https://www.owasp.org/index.php/Application_Threat_Modeling)
 * [Microsoft SDL Threat Modeling Tool](http://www.microsoft.com/security/sdl/adopt/threatmodeling.aspx)
 * [xkcd Exploits of a Mom](http://xkcd.com/327)
-* [Firefox Groundspeed Addon](https://addons.mozilla.org/en-us/firefox/addon/groundspeed)
-* [Rainbow-Table](https://de.wikipedia.org/wiki/Rainbow_Table)
+* [Firefox Groundspeed Add-on](https://addons.mozilla.org/en-us/firefox/addon/groundspeed)
+* [Rainbow Table](https://de.wikipedia.org/wiki/Rainbow_Table)
 * [Reverse Hash Calculator](https://isc.sans.edu/tools/reversehash.html)
 * [hashcat](http://hashcat.net)
 * [jBCrypt](http://www.mindrot.org/projects/jBCrypt)
@@ -55,14 +61,14 @@
 * [Robustheit](https://de.wikipedia.org/wiki/Robustheit)
 
 ## Kapitel 5
-* [HTTP Strict Transport Security (HSTS)](http://tools.ietf.org/html/rfc6797)
-* [sslstrip](http://www.thoughtcrime.org/software/sslstrip)
-* [Spring Security 3.2.0 Security Headers](http://spring.io/blog/2013/08/23/spring-security-3-2-0-rc1-highlights-security-headers)
-* [Security Capabilities Comparison (HSTS & CSP) for Mobile & Desktop Browsers](http://michael-coates.blogspot.de/2013/09/security-capabilities-comparison-hsts.html)
 * [TLS 1.0](http://tools.ietf.org/html/rfc2246)
 * [TLS 1.2](http://tools.ietf.org/html/rfc5246)
 * [Recommendations for Secure Use of TLS and DTLS](http://tools.ietf.org/html/draft-sheffer-tls-bcp-00)
 * [SSL Labs](https://www.ssllabs.com)
+* [HTTP Strict Transport Security (HSTS)](http://tools.ietf.org/html/rfc6797)
+* [sslstrip](http://www.thoughtcrime.org/software/sslstrip)
+* [Spring Security 3.2.0 Security Headers](http://spring.io/blog/2013/08/23/spring-security-3-2-0-rc1-highlights-security-headers)
+* [Security Capabilities Comparison (HSTS & CSP) for Mobile & Desktop Browsers](http://michael-coates.blogspot.de/2013/09/security-capabilities-comparison-hsts.html)
 * [Selenium](http://www.seleniumhq.org)
 
 ## Kapitel 6
@@ -79,14 +85,13 @@
 * [Apache HTTP Server mod_rewrite and mod_dav Vulnerabilities](http://secunia.com/advisories/53154)
 
 ## Kapitel 7
-* [Apache Tomcat](http://tomcat.apache.org)
+* [Apache Tomcat Migration Guide](tomcat.apache.org/migration-7.html#Session_cookie_configuration)
 * [OWASP Java HTML Sanitizer Project](https://www.owasp.org/index.php/OWASP_Java_HTML_Sanitizer_Project)
 * [Java Server Faces selectItems Tag](http://docs.oracle.com/javaee/6/javaserverfaces/2.1/docs/vdldocs/facelets/f/selectItems.html)
-* [What’s New in JSF: A Complete Tour of JSF 2.2](http://www.myexpospace.com/JavaOne2012/SessionFiles/CON3870_PDF_3870_0001.pdf)
 * [Coverity Security Library (CSL)](https://github.com/coverity/coverity-security-library)
 * [Coverity Security Library Tutorial](http://www.coverity.com/srl/a-guide-to-fixing-xss-for-devs.html)
 * [OWASP Java Encoder Project](https://www.owasp.org/index.php/OWASP_Java_Encoder_Project)
-* [Firefox NoScript Addon](http://noscript.net)
+* [Firefox NoScript Add-on](http://noscript.net)
 * [Anti cross-site scripting (XSS) filter for Java web apps](http://www.javacodegeeks.com/2012/07/anti-cross-site-scripting-xss-filter.html)
 * [Content Security Policy (CSP)](http://www.w3.org/TR/CSP)
 
@@ -105,19 +110,25 @@
 ## Kapitel 9
 * [Jenkins](http://jenkins-ci.org)
 * [Hudson](http://hudson-ci.org)
+* [Eclipse](http://www.eclipse.org)
 * [FindBugs](http://findbugs.sourceforge.net)
 * [FindBugs Bug Descriptions](http://findbugs.sourceforge.net/bugDescriptions.html)
 * [PMD](http://pmd.sourceforge.net)
 * [PMD Security Code Guidelines](http://pmd.sourceforge.net/pmd-5.0.3/rules/java/sunsecure.html)
 * [Java Secure Coding Guidelines](http://www.oracle.com/technetwork/java/seccodeguide-139067.html)
+* [OWASP Dependency Check](https://www.owasp.org/index.php/OWASP_Dependency_Check)
+* [National Vulnerability Database](https://nvd.nist.gov)
+* [Checkstyle](http://checkstyle.sourceforge.net)
 * [OWASP ZAP](https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project)
 * [OWASP ZAP Introduction](https://www.youtube.com/watch?v=a-lJafBdAeM)
 * [OWASP Security Shepherd](https://www.owasp.org/index.php/OWASP_Security_Shepherd)
 * [OWASP Broken Web Applications Project](https://www.owasp.org/index.php/OWASP_Broken_Web_Applications_Project)
+* [VMware](http://www.vmware.com)
+* [VirtualBox](https://www.virtualbox.org)
 * [sqlmap](http://sqlmap.org)
 
 ## Kapitel 10
-* [Spring Security](http://projects.spring.io/spring-security/)
+* [Spring Security](http://projects.spring.io/spring-security)
 * [Apache Shiro](http://shiro.apache.org)
 * [Java Community Process](http://www.jcp.org)
 * [CrypTool](http://www.cryptool.de)
@@ -127,8 +138,11 @@
 
 ## Anhang
 * [Spring Framework](http://projects.spring.io/spring-framework)
-* [Spring Security](http://projects.spring.io/spring-security/)
+* [Spring Security](http://projects.spring.io/spring-security)
 * [Central Authentication Service](http://www.jasig.org/cas)
+* [LDAP](http://tools.ietf.org/html/rfc4510)
+* [OpenID](http://openid.net)
+* [X.509](http://www.itu.int/rec/T-REC-X.509)
 * [Spring Security 3.2.0 CSRF Protection](http://spring.io/blog/2013/08/21/spring-security-3-2-0-rc1-highlights-csrf-protection)
 * [Spring Security 3.2.0 Security Headers](http://spring.io/blog/2013/08/23/spring-security-3-2-0-rc1-highlights-security-headers)
 * [Apache Shiro](http://shiro.apache.org)
