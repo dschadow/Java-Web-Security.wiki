@@ -74,7 +74,7 @@ Alle Links aus dem Buch **Java-Web-Security - Sichere Webanwendungen mit Java en
 * [Selenium](http://www.seleniumhq.org)
 
 ## Kapitel 6
-* [Phrack Magazine SQL Injection](http://www.phrack.org/issues.html?id=8&issue=54)
+* [Phrack Magazine SQL Injection](http://www.phrack.org/issues/54/8.html#article)
 * [sqlmap](http://sqlmap.org)
 * [OWASP Testing Guide](https://www.owasp.org/index.php/OWASP_Testing_Project)
 * [Spring Framework](http://projects.spring.io/spring-framework)
