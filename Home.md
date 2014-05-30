@@ -87,7 +87,7 @@ Alle Links aus dem Buch **Java-Web-Security - Sichere Webanwendungen mit Java en
 * [Apache HTTP Server mod_rewrite and mod_dav Vulnerabilities](http://secunia.com/advisories/53154)
 
 ## Kapitel 7
-* [Apache Tomcat Migration Guide](tomcat.apache.org/migration-7.html#Session_cookie_configuration)
+* [Apache Tomcat Migration Guide](http://tomcat.apache.org/migration-7.html#Session_cookie_configuration)
 * [OWASP Java HTML Sanitizer Project](https://www.owasp.org/index.php/OWASP_Java_HTML_Sanitizer_Project)
 * [Java Server Faces selectItems Tag](http://docs.oracle.com/javaee/6/javaserverfaces/2.1/docs/vdldocs/facelets/f/selectItems.html)
 * [Coverity Security Library (CSL)](https://github.com/coverity/coverity-security-library)
