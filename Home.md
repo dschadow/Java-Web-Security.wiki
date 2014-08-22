@@ -43,7 +43,7 @@ Alle Links aus dem Buch **Java-Web-Security - Sichere Webanwendungen mit Java en
 * [OWASP Dependency Check](https://www.owasp.org/index.php/OWASP_Dependency_Check)
 * [OWASP Top 10](https://www.owasp.org/index.php/OWASP_Top_Ten)
 * [Threat Modeling](https://www.owasp.org/index.php/Application_Threat_Modeling)
-* [Microsoft SDL Threat Modeling Tool](http://www.microsoft.com/security/sdl/adopt/threatmodeling.aspx)
+* [Microsoft Threat Modeling Tool](http://www.microsoft.com/en-us/download/details.aspx?id=42518)
 * [xkcd Exploits of a Mom](http://xkcd.com/327)
 * [Firefox Groundspeed Add-on](https://addons.mozilla.org/en-us/firefox/addon/groundspeed)
 * [Rainbow Table](https://de.wikipedia.org/wiki/Rainbow_Table)
